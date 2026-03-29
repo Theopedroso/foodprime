@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>FoodPrime | Restaurante Premium</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="header">
+  <div class="nav">
+    <h2>Food<span>Prime</span></h2>
+
+    <nav>
+      <a href="#inicio">Início</a>
+      <a href="#cardapio">Cardápio</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </div>
+</header>
+
+<section id="inicio" class="hero">
+  <div class="overlay"></div>
+
+  <div class="hero-content">
+    <h1>Experiência gastronômica premium</h1>
+    <p>Sabores únicos com ambiente sofisticado</p>
+
+    <a href="#cardapio" class="btn">Ver cardápio</a>
+  </div>
+</section>
+
+<section id="cardapio" class="section">
+  <h2>Nosso Cardápio</h2>
+
+  <div class="menu-buttons">
+    <button onclick="filtrar('todos')">Todos</button>
+    <button onclick="filtrar('prato')">Pratos</button>
+    <button onclick="filtrar('bebida')">Bebidas</button>
+  </div>
+
+  <div class="menu-grid">
+
+    <div class="menu-item prato">
+      <h3>🍝 Massa Premium</h3>
+      <p>Molho especial da casa</p>
+      <span>R$ 59</span>
+    </div>
+
+    <div class="menu-item prato">
+      <h3>🥩 Steak Grill</h3>
+      <p>Corte nobre com tempero especial</p>
+      <span>R$ 89</span>
+    </div>
+
+    <div class="menu-item bebida">
+      <h3>🍷 Vinho Importado</h3>
+      <p>Seleção premium</p>
+      <span>R$ 120</span>
+    </div>
+
+    <div class="menu-item bebida">
+      <h3>🥤 Drink Especial</h3>
+      <p>Receita exclusiva</p>
+      <span>R$ 35</span>
+    </div>
+
+  </div>
+</section>
+
+<section id="contato" class="cta">
+  <h2>Reserve agora sua mesa</h2>
+  <a href="#" class="btn">Entrar em contato</a>
+</section>
+
+<footer>
+  <p>© 2026 FoodPrime</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
